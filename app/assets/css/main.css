@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+  min-width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  min-width: 100%;
+  overflow-x: hidden;
+  font-family: "Poppins", sans-serif;
+}
+
+.font-roboto-condensed {
+  font-family: "Roboto Condensed", sans-serif;
+}
+
+.font-nunito-sans {
+  font-family: "Nunito Sans", sans-serif;
+}
+
+@layer utilities {
+  /* Animation delay utilities */
+  .animation-delay-100 {
+    animation-delay: 0.1s !important;
+  }
+  
+  .animation-delay-200 {
+    animation-delay: 0.2s !important;
+  }
+  
+  .animation-delay-300 {
+    animation-delay: 0.3s !important;
+  }
+  
+  .animation-delay-400 {
+    animation-delay: 0.4s !important;
+  }
+
+  /* Vertical text orientation for freshness strip */
+  .text-vertical {
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+    transform: rotate(180deg);
+  }
+}
